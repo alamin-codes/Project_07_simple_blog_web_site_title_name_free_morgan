@@ -1,0 +1,101 @@
+/* Reset-code */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Header-css-start */
+.header {
+    background: #101446;
+}
+
+.navbar-nav {
+    margin-left: 150px;
+}
+
+/* Header-css-end */
+
+
+/* Banner-css-start */
+.navbar-nav {
+    margin-left: 45%;
+}
+
+.banner {
+    background: url(https://i.ibb.co/T8s63jx/intro-bg.jpg) no-repeat center center;
+    background-size: cover;
+    padding: 150px 0;
+}
+
+/* Banner-css-end */
+
+
+/* Teem-css-start */
+.teem {
+    width: 100%;
+    background: #BAC1F3;
+}
+
+.card {
+    background: #BAC1F3;
+}
+
+.teem-member-details .btn {
+    background: #337AB7;
+}
+
+/* Teem-css-end */
+
+/* About-css-start */
+.about {
+    background: #C2D4EA;
+}
+
+/* About-css-end */
+
+
+
+@media (max-width: 768px) {
+    .google-map iframe {
+        width: 400px;
+    }
+
+    .navbar-nav {
+        margin-left: 75%;
+    }
+}
+
+@media (max-width: 425px) {
+    .google-map iframe {
+        width: 423px;
+    }
+
+    .navbar-nav {
+        margin-left: 58%;
+    }
+}
+
+@media (max-width: 375px) {
+    .google-map iframe {
+        width: 373px;
+    }
+
+    .navbar-nav {
+        margin-left: 58%;
+    }
+}
+
+@media (max-width: 320px) {
+    .google-map iframe {
+        width: 318px;
+    }
+
+    .navbar-nav {
+        margin-left: 58%;
+    }
+}
